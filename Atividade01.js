@@ -29,7 +29,11 @@ function mediaDosAlunos(primeiraNota, segundaNota){
         return 'Aluno reprovado';
     };
 };
+// Media do Guilherme
+mediaDosAlunos(notas[0].primeiraNota, notas[0].segundaNota)
 
+//Media do Davy
+mediaDosAlunos(notas[1].primeiraNota, notas[1].segundaNota)
 
 // Percorrendo as notas com foreach
 
